@@ -3,3 +3,6 @@
 
 ### React air bnb calendar
 https://github.com/airbnb/react-dates
+
+React icons
+https://react-icons.github.io/react-icons/
