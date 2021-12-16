@@ -11,3 +11,6 @@ https://react-icons.github.io/react-icons/
 
 ### Documentation for Calendar - datepicker
 https://reactdatepicker.com/#example-date-range-for-one-datepicker-with-disabled-dates-highlighted
+
+### Documentation for React Dropdown - check what kind of data structures it accepts once we hook it up with the backend
+https://www.npmjs.com/package/react-dropdown
