@@ -14,3 +14,7 @@ https://reactdatepicker.com/#example-date-range-for-one-datepicker-with-disabled
 
 ### Documentation for React Dropdown - check what kind of data structures it accepts once we hook it up with the backend
 https://www.npmjs.com/package/react-dropdown
+
+
+## React auto-suggest or Google places auto suggest - (if we have time I would love to implement this)
+https://npm.io/search/keyword:react+autocomplete
