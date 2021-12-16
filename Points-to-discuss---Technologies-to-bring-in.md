@@ -16,5 +16,5 @@ https://reactdatepicker.com/#example-date-range-for-one-datepicker-with-disabled
 https://www.npmjs.com/package/react-dropdown
 
 
-## React auto-suggest or Google places auto suggest - (if we have time I would love to implement this)
+### React auto-suggest or Google places auto suggest - (if we have time I would love to implement this)
 https://npm.io/search/keyword:react+autocomplete
